@@ -13,6 +13,7 @@
   ],
   "scripts": {
     "build": "tsc -p .",
+    "prepare": "tsc -p .",
     "test": "npm run build && node --test dist/test/core.test.js",
     "demo": "npm run build && node dist/src/cli.js --demo",
     "prepublishOnly": "npm test"
